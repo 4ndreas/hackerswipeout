@@ -4,6 +4,8 @@ Arbeitstitel. Ein Cockpit-Shooter auf einem WipEout-artigen Track, angelehnt an 
 
 Stand: Version 0.3 (höheres Tempo, Boost als Vorrat, Zieltor am Levelende, Schlusspunkte aus Zeit und Schild). Nur für den internen Gebrauch.
 
+<img width="2560" height="1440" alt="hackers_wipeout_v0 3_zieltor" src="https://github.com/user-attachments/assets/8bef47d8-2a6b-46e8-be23-e3b12b47a5b0" />
+
 ## Starten
 
 1. Godot 4.7.2 oder neuer installieren (Standard-Version, kein .NET nötig).
