@@ -1,0 +1,74 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Hackers Wipeout"
+config/description="Cockpit-Shooter auf einem WipEout-artigen Track, angelehnt an die Spielsequenz aus dem Film Hackers (1995)."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+InputSetup="*res://scripts/core/input_setup.gd"
+Settings="*res://scripts/core/settings.gd"
+Game="*res://scripts/core/game.gd"
+Scores="*res://scripts/core/scores.gd"
+Audio="*res://scripts/core/audio.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[dotnet]
+
+project/assembly_name="Hackers Wipeout"
+
+[physics]
+
+3d/default_gravity=22.0
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+
+[shader_globals]
+
+retro_snap={
+"type": "float",
+"value": 1.0
+}
+retro_affine={
+"type": "float",
+"value": 0.0
+}
+world_fog_color={
+"type": "color",
+"value": Color(0.62, 0.05, 0.09, 1)
+}
+world_fog_start={
+"type": "float",
+"value": 220.0
+}
+world_fog_end={
+"type": "float",
+"value": 1100.0
+}
+world_light_dir={
+"type": "vec3",
+"value": Vector3(-0.45, 0.8, 0.35)
+}
